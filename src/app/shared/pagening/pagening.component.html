@@ -1,0 +1,11 @@
+<nav aria-label="Page navigation example" *ngIf="showPager">
+  <ul class="pagination justify-content-center">
+    <li [class]="page==0 || !allowBack ?'page-item disabled':'page-item'">
+      <a class="page-link" (click)="send(page-1)">Previous</a>
+    </li>
+    <li class="page-item disabled"><a class="page-link">{{page + 1}} of {{totalItems}}</a></li>
+    <li [class]="page==totalItems-1 ?'page-item disabled':'page-item'">
+      <a class="page-link" (click)="send(page+1)">Next</a>
+    </li>
+  </ul>
+</nav>

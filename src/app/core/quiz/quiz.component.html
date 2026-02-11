@@ -1,0 +1,56 @@
+<div class="header-info" *ngIf="quiz.config.showClock">
+  Time Left: {{displayTime}}
+</div>
+
+<div class="container" *ngIf="mode!='result'">
+  <div class="row">
+    <div class="col-6">
+      <h1> {{quiz.name}}</h1>
+      <p>{{quiz.description}}</p>
+    </div>
+  </div>
+
+  <app-display (notif)="getdispaly($event)" [mdisplay]="'quiz'"></app-display>
+  <app-display (notif)="getdispaly($event)" [mdisplay]="'review'" *ngIf="quiz.config.allowReview"></app-display>
+  <app-display (notif)="getdispaly($event)" [mdisplay]="'submit'"></app-display>
+
+  <hr>
+  <app-config [data]="quiz.config"></app-config>
+</div>
+
+@if(mode=='quiz') {
+<div>
+  @for (q of quiz.questions; track $index)
+  {
+  @if ($index==pg) {
+  <app-question [qt]="q" [mode]="mode"></app-question>
+  }
+  }
+  <app-pagening (notif)="recuper($event)" [page]="pg" [totalItems]="quiz.questions.length"
+    [allowBack]="quiz.config.allowBack" [showPager]="quiz.config.showPager">
+  </app-pagening>
+</div>
+}
+@if(mode=='review') {
+<div>
+  <h3>Review</h3>
+  <div class="row">
+    @for (q of quiz.questions; track $index)
+    {
+    <div class="col-4">
+      <app-question [qt]="q" [mode]="mode"></app-question>
+    </div>
+    }
+  </div>
+</div>
+}
+
+@if(mode=='submit') {
+<div>
+  <h3>Result</h3>
+  @for (q of quiz.questions; track $index)
+  {
+  <app-question [qt]="q" [mode]="mode"></app-question>
+  }
+</div>
+}

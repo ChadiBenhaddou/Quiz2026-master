@@ -1,0 +1,27 @@
+<div class="container mt-4">
+    <h2>Users List</h2>
+    <p>Fetching users...</p>
+    @if (users.length > 0) {
+    <div class="row">
+        @for (user of users; track user.id) {
+        <div class="col-md-4 mb-4">
+            <div class="card" style="width: 18rem;">
+                <img src="https://laser360clinic.com/wp-content/uploads/2020/08/user-image.jpg" class="card-img-top"
+                    alt="User Image">
+                <div class="card-body">
+                    <h5 class="card-title">{{user.name}}</h5>
+                    <p class="card-text">
+                        <strong>Email:</strong> {{user.email}}<br>
+                        <strong>Phone:</strong> {{user.phone}}<br>
+                        <strong>Company:</strong> {{user.company.name}}
+                    </p>
+                    <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+            </div>
+        </div>
+        }
+    </div>
+    } @else {
+    <p>No users found or loading...</p>
+    }
+</div>

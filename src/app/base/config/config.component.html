@@ -1,0 +1,65 @@
+<div class="accordion" id="accordionExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
+        aria-expanded="true" aria-controls="collapseOne">
+        Configuration du QuiZ
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <form>
+          <div class="mb-3 form-check">
+            <input type="checkbox" class="form-check-input" id="allowBack" [(ngModel)]="data.allowBack"
+              name="allowBack">
+            <label class="form-check-label" for="allowBack">Allow Back</label>
+          </div>
+          <div class="mb-3 form-check">
+            <input type="checkbox" class="form-check-input" id="allowReview" [(ngModel)]="data.allowReview"
+              name="allowReview">
+            <label class="form-check-label" for="allowReview">Allow Review</label>
+          </div>
+          <div class="mb-3 form-check">
+            <input type="checkbox" class="form-check-input" id="autoMove" [(ngModel)]="data.autoMove" name="autoMove">
+            <label class="form-check-label" for="autoMove">Auto Move</label>
+          </div>
+          <div class="mb-3">
+            <label for="duration" class="form-label">Duration (Minutes)</label>
+            <input type="number" class="form-control" id="duration" [(ngModel)]="data.duration" name="duration">
+          </div>
+          <div class="mb-3">
+            <label for="pageSize" class="form-label">Page Size</label>
+            <input type="number" class="form-control" id="pageSize" [(ngModel)]="data.pageSize" name="pageSize">
+          </div>
+          <div class="mb-3 form-check">
+            <input type="checkbox" class="form-check-input" id="requiredAll" [(ngModel)]="data.requiredAll"
+              name="requiredAll">
+            <label class="form-check-label" for="requiredAll">Required All</label>
+          </div>
+          <div class="mb-3 form-check">
+            <input type="checkbox" class="form-check-input" id="richText" [(ngModel)]="data.richText" name="richText">
+            <label class="form-check-label" for="richText">Rich Text</label>
+          </div>
+          <div class="mb-3 form-check">
+            <input type="checkbox" class="form-check-input" id="shuffleQuestions" [(ngModel)]="data.shuffleQuestions"
+              name="shuffleQuestions">
+            <label class="form-check-label" for="shuffleQuestions">Shuffle Questions</label>
+          </div>
+          <div class="mb-3 form-check">
+            <input type="checkbox" class="form-check-input" id="shuffleOptions" [(ngModel)]="data.shuffleOptions"
+              name="shuffleOptions">
+            <label class="form-check-label" for="shuffleOptions">Shuffle Options</label>
+          </div>
+          <div class="mb-3 form-check">
+            <input type="checkbox" class="form-check-input" id="showClock" [(ngModel)]="data.showClock"
+              name="showClock">
+            <label class="form-check-label" for="showClock">Show Clock</label>
+          </div>
+          <div class="mb-3 form-check">
+            <input type="checkbox" class="form-check-input" id="showPager" [(ngModel)]="data.showPager"
+              name="showPager">
+            <label class="form-check-label" for="showPager">Show Pager</label>
+          </div>
+        </form>
+      </div>
+    </div>
