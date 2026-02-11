@@ -1,59 +1,33 @@
-# Isga2026
+# Quiz & Users App (Learning Angular)
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.14.
+This project is a simple Angular application created **solely for the purpose of learning Angular**. It demonstrates core Angular concepts such as components, services, routing, and HTTP communication.
 
-## Development server
+## Features
 
-To start a local development server, run:
+### 1. Quiz Module
+An interactive quiz application with extensive configuration options:
+-   **Configurable Settings**: Allow review, shuffle questions/options, show/hide clock, pagination controls, and more.
+-   **Timer**: Built-in countdown timer.
+-   **Review Mode**: Review answers before submitting.
 
-```bash
-ng serve
-```
+### 2. User Module
+A demonstration of fetching data from an external API (`https://jsonplaceholder.typicode.com/users`).
+-   **Data Fetching**: Uses Angular's `HttpClient` to retrieve user data.
+-   **Display**: Renders users in responsive Bootstrap cards.
+-   **Visuals**: Includes placeholder user images.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Technologies Used
+-   **Angular 19**: Frontend framework.
+-   **Bootstrap 5**: For styling and responsive layout.
+-   **JSONPlaceholder**: Mock API for user data.
 
-## Code scaffolding
+## Getting Started
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+### Development Server
+Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
 
-```bash
-ng generate component component-name
-```
+### Build
+Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## Note
+This project is for educational purposes and is not intended for production use.
